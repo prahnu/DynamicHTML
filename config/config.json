@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "dynamic-html-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/dynamicHtml/DynamicHtmlWebPart.js",
+          "manifest": "./src/webparts/dynamicHtml/DynamicHtmlWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "DynamicHtmlWebPartStrings": "lib/webparts/dynamicHtml/loc/{locale}.js"
+  }
+}
